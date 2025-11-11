@@ -1,0 +1,6 @@
+35,Ayush,present
+36,Dhiraj,present
+44,Ram,present
+45,Hari,present
+46,shyam,present
+47,bunny,present
